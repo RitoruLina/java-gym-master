@@ -5,11 +5,11 @@ public class TrainingSession {
     //тренер
     private Coach coach;
     //день недели
-    private GymApp.DayOfWeek dayOfWeek;
+    private DayOfWeek dayOfWeek;
     //время начала занятия
-    private GymApp.TimeOfDay timeOfDay;
+    private TimeOfDay timeOfDay;
 
-    public TrainingSession(Group group, Coach coach, GymApp.DayOfWeek dayOfWeek, GymApp.TimeOfDay timeOfDay) {
+    public TrainingSession(Group group, Coach coach, DayOfWeek dayOfWeek, TimeOfDay timeOfDay) {
         this.group = group;
         this.coach = coach;
         this.dayOfWeek = dayOfWeek;
@@ -24,11 +24,11 @@ public class TrainingSession {
         return coach;
     }
 
-    public GymApp.DayOfWeek getDayOfWeek() {
+    public DayOfWeek getDayOfWeek() {
         return dayOfWeek;
     }
 
-    public GymApp.TimeOfDay getTimeOfDay() {
+    public TimeOfDay getTimeOfDay() {
         return timeOfDay;
     }
 }
